@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Harmony Fest Lesotho</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Menu -->
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h2>Harmony Fest</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="schedule.html">Schedule</a></li>
+                    <li><a href="tickets.html">Tickets</a></li>
+                    <li><a href="gallery.html" class="active">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Gallery</h1>
+            <p>Relive the magic of Harmony Fest through our memories</p>
+        </div>
+    </section>
+
+    <!-- Gallery Content -->
+    <section class="gallery-section">
+        <div class="container">
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">All Photos</button>
+                <button class="filter-btn" data-filter="performances">Performances</button>
+                <button class="filter-btn" data-filter="crowd">Crowd</button>
+                <button class="filter-btn" data-filter="venue">Venue</button>
+                <button class="filter-btn" data-filter="behind">Behind the Scenes</button>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="performances">
+                    <img src="https://picsum.photos/seed/performance1/400/300.jpg" alt="Live Performance">
+                    <div class="gallery-overlay">
+                        <h3>Main Stage Performance</h3>
+                        <p>Day 2 Headliner</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="crowd">
+                    <img src="https://picsum.photos/seed/crowd1/400/300.jpg" alt="Festival Crowd">
+                    <div class="gallery-overlay">
+                        <h3>Amazing Crowd</h3>
+                        <p>Saturday Evening</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="venue">
+                    <img src="https://picsum.photos/seed/venue1/400/300.jpg" alt="Festival Venue">
+                    <div class="gallery-overlay">
+                        <h3>Festival Grounds</h3>
+                        <p>Main Area</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="performances">
+                    <img src="https://picsum.photos/seed/performance2/400/300.jpg" alt="Artist Performance">
+                    <div class="gallery-overlay">
+                        <h3>Acoustic Session</h3>
+                        <p>Jazz Tent</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="behind">
+                    <img src="https://picsum.photos/seed/behind1/400/300.jpg" alt="Behind the Scenes">
+                    <div class="gallery-overlay">
+                        <h3>Stage Setup</h3>
+                        <p>Preparation</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="crowd">
+                    <img src="https://picsum.photos/seed/crowd2/400/300.jpg" alt="Happy Festival Goers">
+                    <div class="gallery-overlay">
+                        <h3>Festival Friends</h3>
+                        <p>Meeting New People</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="venue">
+                    <img src="https://picsum.photos/seed/venue2/400/300.jpg" alt="Food Court">
+                    <div class="gallery-overlay">
+                        <h3>Food Court</h3>
+                        <p>Local Cuisine</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="performances">
+                    <img src="https://picsum.photos/seed/performance3/400/300.jpg" alt="Band Performance">
+                    <div class="gallery-overlay">
+                        <h3>Rock Band</h3>
+                        <p>Rock Stage</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="behind">
+                    <img src="https://picsum.photos/seed/behind2/400/300.jpg" alt="Sound Check">
+                    <div class="gallery-overlay">
+                        <h3>Sound Check</h3>
+                        <p>Technical Team</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="crowd">
+                    <img src="https://picsum.photos/seed/crowd3/400/300.jpg" alt="Dancing Crowd">
+                    <div class="gallery-overlay">
+                        <h3>Dancing</h3>
+                        <p>Electronic Stage</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="venue">
+                    <img src="https://picsum.photos/seed/venue3/400/300.jpg" alt="Camping Area">
+                    <div class="gallery-overlay">
+                        <h3>Camping Area</h3>
+                        <p>Overnight Stay</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="performances">
+                    <img src="https://picsum.photos/seed/performance4/400/300.jpg" alt="Solo Artist">
+                    <div class="gallery-overlay">
+                        <h3>Solo Performance</h3>
+                        <p>Main Stage</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Section -->
+    <section class="video-section">
+        <div class="container">
+            <h2>Festival Highlights</h2>
+            <div class="video-grid">
+                <div class="video-item">
+                    <div class="video-thumbnail">
+                        <img src="https://picsum.photos/seed/video1/400/225.jpg" alt="Video Thumbnail">
+                        <div class="play-button">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                    <h3>Day 1 Highlights</h3>
+                    <p>Best moments from opening day</p>
+                </div>
+                <div class="video-item">
+                    <div class="video-thumbnail">
+                        <img src="https://picsum.photos/seed/video2/400/225.jpg" alt="Video Thumbnail">
+                        <div class="play-button">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                    <h3>Artist Interviews</h3>
+                    <p>Behind the scenes with performers</p>
+                </div>
+                <div class="video-item">
+                    <div class="video-thumbnail">
+                        <img src="https://picsum.photos/seed/video3/400/225.jpg" alt="Video Thumbnail">
+                        <div class="play-button">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                    <h3>Festival Aftermovie</h3>
+                    <p>Complete festival experience</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Harmony Fest</h3>
+                    <p>Annual Music Festival celebrating unity through music</p>
+                    <div class="social-icons">
+                        <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+                        <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://youtube.com" target="_blank"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-phone"></i> +266 57856474</p>
+                    <p><i class="fas fa-envelope"></i> info@harmonyfest.co.ls</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Harmony Park, Maseru, Lesotho</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="schedule.html">Event Schedule</a></li>
+                        <li><a href="tickets.html">Buy Tickets</a></li>
+                        <li><a href="https://www.bandsintown.com" target="_blank">Partner Site</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Harmony Fest. All rights reserved. | Designed with <i class="fas fa-heart"></i> for music lovers</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Gallery Filter Functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const galleryItems = document.querySelectorAll('.gallery-item');
+
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const filter = this.getAttribute('data-filter');
+                    
+                    // Remove active class from all buttons
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    // Filter gallery items
+                    galleryItems.forEach(item => {
+                        if (filter === 'all' || item.getAttribute('data-category') === filter) {
+                            item.style.display = 'block';
+                            setTimeout(() => {
+                                item.style.opacity = '1';
+                                item.style.transform = 'scale(1)';
+                            }, 10);
+                        } else {
+                            item.style.opacity = '0';
+                            item.style.transform = 'scale(0.8)';
+                            setTimeout(() => {
+                                item.style.display = 'none';
+                            }, 300);
+                        }
+                    });
+                });
+            });
+
+            // Gallery Item Click Handler
+            galleryItems.forEach(item => {
+                item.addEventListener('click', function() {
+                    const img = this.querySelector('img');
+                    const overlay = this.querySelector('.gallery-overlay');
+                    const title = overlay.querySelector('h3').textContent;
+                    
+                    // Create lightbox
+                    const lightbox = document.createElement('div');
+                    lightbox.className = 'lightbox';
+                    lightbox.innerHTML = `
+                        <div class="lightbox-content">
+                            <img src="${img.src}" alt="${title}">
+                            <div class="lightbox-info">
+                                <h3>${title}</h3>
+                                <p>${overlay.querySelector('p').textContent}</p>
+                            </div>
+                            <button class="lightbox-close">&times;</button>
+                        </div>
+                    `;
+                    
+                    document.body.appendChild(lightbox);
+                    
+                    // Close lightbox
+                    lightbox.querySelector('.lightbox-close').addEventListener('click', function() {
+                        lightbox.remove();
+                    });
+                    
+                    lightbox.addEventListener('click', function(e) {
+                        if (e.target === lightbox) {
+                            lightbox.remove();
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+
+    <style>
+        /* Additional styles for gallery page */
+        .page-header {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://picsum.photos/seed/gallery-header/1920/400.jpg');
+            background-size: cover;
+            background-position: center;
+            padding: 100px 0;
+            text-align: center;
+            color: white;
+        }
+
+        .gallery-section {
+            padding: 80px 0;
+            background: white;
+        }
+
+        .gallery-filters {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            padding: 10px 20px;
+            border: 2px solid #667eea;
+            background: transparent;
+            color: #667eea;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: bold;
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: 10px;
+            overflow: hidden;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(0,0,0,0.8));
+            color: white;
+            padding: 2rem 1rem 1rem;
+            transform: translateY(100%);
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            transform: translateY(0);
+        }
+
+        .gallery-overlay h3 {
+            margin-bottom: 0.5rem;
+            font-size: 1.2rem;
+        }
+
+        .video-section {
+            padding: 80px 0;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        }
+
+        .video-section h2 {
+            text-align: center;
+            margin-bottom: 3rem;
+            color: #333;
+        }
+
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .video-item {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .video-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .video-thumbnail {
+            position: relative;
+            cursor: pointer;
+        }
+
+        .video-thumbnail img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .play-button {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 60px;
+            height: 60px;
+            background: rgba(102, 126, 234, 0.9);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5rem;
+            transition: all 0.3s ease;
+        }
+
+        .video-item:hover .play-button {
+            background: rgba(102, 126, 234, 1);
+            transform: translate(-50%, -50%) scale(1.1);
+        }
+
+        .video-item h3 {
+            padding: 1rem;
+            margin: 0;
+            color: #333;
+        }
+
+        .video-item p {
+            padding: 0 1rem 1rem;
+            color: #666;
+            margin: 0;
+        }
+
+        .lightbox {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.9);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 10000;
+            animation: fadeIn 0.3s ease;
+        }
+
+        .lightbox-content {
+            position: relative;
+            max-width: 90%;
+            max-height: 90%;
+            text-align: center;
+        }
+
+        .lightbox-content img {
+            max-width: 100%;
+            max-height: 80vh;
+            border-radius: 10px;
+        }
+
+        .lightbox-info {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            color: white;
+            padding: 1rem;
+            border-radius: 0 0 10px 10px;
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: -40px;
+            right: 0;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 2rem;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .lightbox-close:hover {
+            transform: scale(1.2);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @media (max-width: 768px) {
+            .gallery-grid {
+                grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+                gap: 1rem;
+            }
+            
+            .gallery-filters {
+                gap: 0.5rem;
+            }
+            
+            .filter-btn {
+                padding: 8px 15px;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</body>
+</html>
